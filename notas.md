@@ -91,4 +91,4 @@ muse é a ferramenta de ia da meta, precisamos criar um  plugin para ela usar a 
 
 ## 19. Uso do WhatsApp
 
-abrir mensagem no número 67-99842197 com a saudação de olá! sejam bem vindos
+sim
