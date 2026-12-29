@@ -1,6 +1,6 @@
 # Tarefas: lgpd na prática
 
-**Progresso:** 13 de 15 tarefas (87%)
+**Progresso:** 14 de 15 tarefas (93%)
 
 ## 1. Configuração Inicial
 
@@ -27,4 +27,4 @@
 
 - [x] 4.1 Executar testes end-to-end simulando a navegação nas páginas de artigos, sobre e contato pelo celular
 - [ ] 4.2 Cliente: Obter chave de conexão do banco Supabase e configurar as variáveis de ambiente na Vercel
-- [ ] 4.3 Cliente: Publicar o projeto na Vercel e verificar o site no ar pelo celular
+- [x] 4.3 Cliente: Publicar o projeto na Vercel e verificar o site no ar pelo celular
