@@ -1,6 +1,6 @@
 # Tarefas: lgpd na prática
 
-**Progresso:** 14 de 15 tarefas (93%)
+**Progresso:** 15 de 15 tarefas (100%)
 
 ## 1. Configuração Inicial
 
