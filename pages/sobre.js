@@ -1,9 +1,14 @@
+import Head from 'next/head';
 import Link from 'next/link';
 import { supabase } from '../lib/supabaseClient';
 
 export default function Sobre({ pagina, erro }) {
   return (
     <main className="flex min-h-screen flex-col items-center bg-gray-50 p-4 md:p-8">
+      <Head>
+        <title>Sobre - LGPD na Prática</title>
+        <meta name="description" content="Conheça mais sobre o projeto LGPD na Prática e nossa missão de disseminar conhecimento com privacidade." />
+      </Head>
       <div className="w-full max-w-2xl">
         <div className="mb-6 flex justify-between items-center">
           <Link href="/" className="text-blue-600 hover:underline">&larr; Voltar para a Home</Link>

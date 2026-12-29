@@ -1,6 +1,6 @@
 # Tarefas: lgpd na prática
 
-**Progresso:** 7 de 15 tarefas (47%)
+**Progresso:** 11 de 15 tarefas (73%)
 
 ## 1. Configuração Inicial
 
@@ -17,11 +17,11 @@
 ## 3. Páginas Públicas e Conteúdo
 
 - [x] 3.1 Criar página de listagem e leitura de artigos buscando dados do PostgreSQL
-- [ ] 3.2 Criar página Sobre com base na identidade visual do perfil @lexmetria
-- [ ] 3.3 Criar página de Contato com formulário funcional que salva mensagens no banco
-- [ ] 3.4 Implementar funcionalidade de busca de artigos no site
-- [ ] 3.5 Adicionar botão flutuante do WhatsApp com link formatado (55 + DDD + número) e ícone do Instagram
-- [ ] 3.6 Configurar metatags de SEO para otimização de busca no Google e garantir que nenhum dado de visitante seja coletado
+- [x] 3.2 Criar página Sobre com base na identidade visual do perfil @lexmetria
+- [x] 3.3 Criar página de Contato com formulário funcional que salva mensagens no banco
+- [x] 3.4 Implementar funcionalidade de busca de artigos no site
+- [x] 3.5 Adicionar botão flutuante do WhatsApp com link formatado (55 + DDD + número) e ícone do Instagram
+- [x] 3.6 Configurar metatags de SEO para otimização de busca no Google e garantir que nenhum dado de visitante seja coletado
 
 ## 4. Testes e Publicação
 
