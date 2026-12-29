@@ -22,7 +22,7 @@ público
 
 ## 5. Objetivo
 
-ler atigos
+ler artigos
 
 ## 6. Público
 
@@ -44,7 +44,7 @@ celular
 
 ## 9. Conteúdo
 
-texto e imagens ainda nao existe, quero criar uma forma para que o muse alimente esse site
+texto e imagens ainda não existe, quero criar uma forma para que o muse alimente esse site
 
 ## 10. Identidade visual
 
@@ -56,7 +56,7 @@ não
 
 ## 12. Domínio, busca e privacidade
 
-nao tenho endereço; precisa parecer bem no google; não vamos coletar dados de visitantes
+não tenho endereço; precisa parecer bem no Google; não vamos coletar dados de visitantes
 
 ## 13. Tecnologia
 
@@ -87,7 +87,7 @@ não tenho ideia
 
 ## 18. Painel do museu
 
-muse é a ferramenta de ia da meta, precisamos criar um  plugin para ela usar a pagina para postar
+Muse é a ferramenta de IA da Meta, precisamos criar um plugin para que ela use a página para postar
 
 ## 19. Uso do WhatsApp
 
